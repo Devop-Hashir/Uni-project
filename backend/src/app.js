@@ -8,9 +8,12 @@ const voiceCommandRoutes = require("./routes/voiceCommand.routes");
 
 const app = express();
 app.use(cors({
-  origin: process.env.NODE_ENV === 'production'
-    ? ['https://autohome-iota.vercel.app', 'http://localhost:3000']
-    : '*',
+  origin: [
+    'https://autohome-iota.vercel.app',
+    'https://autohome-git-main-muhammad-hashirs-projects-25b99950.vercel.app',
+    'https://autohome-fn7mrbe1j-muhammad-hashirs-projects-25b99950.vercel.app',
+    'http://localhost:3000'
+  ],
   credentials: false
 }))
 app.use(express.json());
