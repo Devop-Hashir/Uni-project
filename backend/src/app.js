@@ -8,8 +8,10 @@ const voiceCommandRoutes = require("./routes/voiceCommand.routes");
 
 const app = express();
 app.use(cors({
-  origin: '*',
-  credentials: false  // must be false when origin is *
+  origin: process.env.NODE_ENV === 'production'
+    ? ['https://autohome-iota.vercel.app', 'http://localhost:3000']
+    : '*',
+  credentials: false
 }))
 app.use(express.json());
 app.use(cookieParser());

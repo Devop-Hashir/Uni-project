@@ -442,7 +442,7 @@ function RoomModal({ form, setForm, onSave, onClose, isEdit }) {
             margin: "0 0 24px",
             fontSize: "18px",
             fontWeight: "700",
-            color: "#111",
+            color: "white",
           }}
         >
           {isEdit ? "Edit Room" : "Create Room"}
@@ -510,7 +510,7 @@ function RoomModal({ form, setForm, onSave, onClose, isEdit }) {
               cursor: canSave ? "pointer" : "not-allowed",
               fontSize: "14px",
               fontWeight: "700",
-              color: "#111",
+              color: "white",
             }}
           >
             {isEdit ? "Save" : "Create Room"}

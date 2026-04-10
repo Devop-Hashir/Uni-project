@@ -181,7 +181,7 @@ function DevicePageInner() {
             </p>
             <button
               onClick={() => { setPinForm({ pinNumber: '1', label: '' }); setShowPinModal(true) }}
-              style={{ background: '#3F8F3A', border: 'none', borderRadius: '6px', padding: '8px 20px', fontWeight: '700', fontSize: '13px', cursor: 'pointer' }}>
+              style={{ background: '#3F8F3A', color:"white" , border: 'none', borderRadius: '6px', padding: '8px 20px', fontWeight: '700', fontSize: '13px', cursor: 'pointer' }}>
               + Add Pin
             </button>
           </div>
